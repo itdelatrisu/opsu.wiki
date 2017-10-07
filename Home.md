@@ -38,6 +38,24 @@ A [libGDX](https://github.com/fluddokt/opsu "opsu! fork from fluddokt") port by 
 
 ### Desktop port
 
+#### Linux
+
+##### Arch Linux
+
+There are [`opsu`](https://aur.archlinux.org/packages/opsu) and [`opsu-git`](https://aur.archlinux.org/packages/opsu-git) available in the AUR.
+
+This build uses [XDG](https://specifications.freedesktop.org/basedir-spec/basedir-spec-0.6.html), so the config and the log files are in `$XDG_CONFIG_HOME/opsu`, the other user directories and files can be found in `$XDG_DATA_HOME/opsu`.
+
+##### General
+
+Download the latest `opsu-${version}.jar` from the [homepage](https://itdelatrisu.github.io/opsu/) and start the game with `java -jar opsu-${version}.jar`. This build is self contained so it will dump all the files in the working directory and create a bunch of new folders there.
+
+##### Build manually
+
+See [Building](https://github.com/itdelatrisu/opsu#building) for further information.
+
+#### Windows
+
 - Download and install _osu!_ (Ignore if already have _osu!_).
   - `opsu!-{version}.jar` operate using _osu!_ resources.
 - Visit <https://itdelatrisu.github.io/opsu/> .
