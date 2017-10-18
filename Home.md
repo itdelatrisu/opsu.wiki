@@ -5,20 +5,20 @@
 [opsu android]: https://github.com/fluddokt/opsu/releases "opsu! Releases for .apk (fluddokt)"
 
 <!-- image -->
-[opsu]: ./img/opsu-logo.png "opsu! logo"
-[MM]: ./img/opsu_MM.jpg "opsu! Main Menu"
-[SS]: ./img/opsu_SS.jpg "opsu! Song Selection"
-[OP]: ./img/opsu_OP.jpg "opsu! Options sidebar"
-[GM]: ./img/opsu_GM.jpg "opsu! Game Modifiers"
-[G1]: ./img/opsu_G1.jpg "opsu! Gameplay 1"
-[G2]: ./img/opsu_G2.jpg "opsu! Gameplay 2"
-[Result]: ./img/opsu_result.jpg "opsu! Result screen"
-[DL]: ./img/opsu_DL.jpg "opsu! Downloads screen (Online)"
-[MM1]: ./img/opsu_MM1.jpg "opsu! Main Menu (first version)"
+[opsu]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu-logo.png "opsu! logo"
+[MM]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu_MM.jpg "opsu! Main Menu"
+[SS]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu_SS.jpg "opsu! Song Selection"
+[OP]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu_OP.jpg "opsu! Options sidebar"
+[GM]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu_GM.jpg "opsu! Game Modifiers"
+[G1]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu_G1.jpg "opsu! Gameplay 1"
+[G2]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu_G2.jpg "opsu! Gameplay 2"
+[Result]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu_result.jpg "opsu! Result screen"
+[DL]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu_DL.jpg "opsu! Downloads screen (Online)"
+[MM1]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu_MM1.jpg "opsu! Main Menu (first version)"
 
 # opsu!
 
-**[Click here to return to External Ports index page](../ "External Ports index page")**
+**[Click here to return to External Ports index page](https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports "External Ports index page")**
 
 ![opsu! logo][opsu]
 
