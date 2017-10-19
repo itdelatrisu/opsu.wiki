@@ -1,0 +1,366 @@
+您可以在歌曲选择页面的下方找到一个叫做 <code>Other Options</code> 的按钮，单击来打开设置页面.
+
+您会看到一个长得非常像osu!设置界面的设置界面，设置项可以在这里进行更改
+
+=== General ===
+
+==== Language ====
+
+{|
+!width="5%"| 选项
+!width="5%"| 效果
+!width="5%"| 备注
+|-
+| Prefer metadata in original language 
+| 当选中时，歌曲标题和信息会以原歌曲语言显示。如<code>Nichijou Decoration</code>和<code>日常デコレーション</code>
+|
+
+|}
+
+==== Updates ====
+
+{|
+!width="5%"| 选项
+!width="5%"| 效果
+!width="5%"| 备注
+|-
+| Disable automatic updates
+| 当你选中时，opsu!将不会自动更新
+| #仅限桌面版
+#不建议禁用
+|}
+
+=== Graphics 图形选项 ===
+
+==== Layout 界面 ====
+
+{|
+! Option
+! Effect
+! Notes
+|-
+| Resolution
+| 设置游戏屏幕的分辨率
+| 仅限桌面版
+|-
+| Fullscreen
+| 全屏幕游戏
+| 仅限桌面版
+|}
+
+==== Renderer 渲染 ====
+
+{|
+!width="5%"| 选项
+!width="5%"| 效果
+!width="5%"| 备注
+|-
+| Frame limiter
+| 帧数限制器
+| #仅限桌面版
+#如果因为帧数太高导致计算机发热严重(特别是MacBook)，请适当调低帧数限制器
+|-
+| Show FPS counter
+| 在屏幕底部显示一个帧数计
+|
+
+|}
+
+==== Detail Settings 详细设置 ====
+
+{|
+! Option
+! Effect
+! Notes
+|-
+| Snaking sliders
+| Sliders gradually snake out from their starting point.
+|
+
+|-
+| Combo bursts
+| 当达到一定连击数时，一个人物(通常是一个二次元萌娘)会从屏幕旁边蹦出来
+|
+
+|-
+| Hit lighting
+| 击中目标后的闪烁特效
+|
+
+|-
+| Perfect hits
+| 是否显示完美击打时的300分数标记
+| 不建议开启，会严重影响高星图的发挥
+
+|-
+| Follow points
+| Whether to show follow points between hit objects.
+|
+
+|}
+
+==== Main Menu ====
+
+{|
+!width="5%"| 选项
+!width="5%"| 效果
+!width="5%"| 备注
+|-
+| Enable Dynamic Backgrounds
+| 选中时当前歌曲背景会被用于主菜单背景
+| 当你把你的opsu!当做播放器的时候很好看
+
+|-
+| Parallax
+| 添加鼠标移动背景平行特效
+|
+
+|-
+| Enable Theme Song
+| 启动时是否播放主题曲
+| 可以在皮肤中用theme.mp3来更换<del>，例如说换成Nekodex的Circles!</del>。
+
+|}
+
+=== Gameplay ===
+
+==== General ====
+
+{|
+! Option
+! Effect
+! Notes
+|-
+| Background dim
+| Percentage of dim the background image during gameplay
+| 0% - 100%
+|-
+| Force default playfield
+| Use own skin’s playfield
+|
+
+|-
+| Show Hit Error Bar
+| Shows precisely how accurate you were with each hit
+|
+
+|}
+
+=== Audio ===
+
+==== Volume ====
+
+{|
+!width="5%"| 选项
+!width="5%"| 效果
+!width="5%"| 备注
+|-
+| Master
+| Global volume level.
+| 0% - 100%
+|-
+| Music
+| Volume of music.
+| 0% - 100%
+|-
+| Effects
+| Volume of menu and game sounds
+| 0% - 100%
+|-
+| Hit sounds
+| Volume of hit sounds
+| 0% - 100%
+|-
+| Disable all sound effects
+| May resolve Linux sound driver issues. Requires a restart.
+|
+
+|}
+
+==== Offset Adjustment ====
+
+{|
+!width="5%"| 选项
+!width="5%"| 效果
+!width="5%"| 备注
+|-
+| Universal offset
+| Adjust this value if hit objects are out of sync.
+| -500ms - 500ms (-75ms)
+|}
+
+=== Skin ===
+
+==== Skin ====
+
+{|
+!width="5%"| 选项
+!width="5%"| 效果
+!width="5%"| 备注
+|-
+| Skin
+| Click to change skin
+| Default skin is called “Default”
+|-
+| Load HD images
+| Load HD (<code>@2x</code>) images when available. Increases memory usage and loading times.
+|
+
+|-
+| Ignore all beatmap skins
+| Ignore Beatmaps’ Skins
+|
+
+|-
+| Always use skin cursor
+| Use own skin cursor
+|
+
+|-
+| Cursor Size
+| Change the cursor scale
+| 0.50x - 2.00x. Default is 1.00x
+|-
+| Disable Cursor
+| Hide the cursor sprite
+|
+
+|}
+
+=== Input ===
+
+==== Mouse ====
+
+{|
+!width="5%"| 选项
+!width="5%"| 效果
+!width="5%"| 备注
+|-
+| Disable mouse wheel in play mode
+| During play, you can use the mouse wheel to adjust the volume and pause the game. This will disable that functionality.
+| No effect in Android port
+|-
+| Disable mouse buttons in play mode
+| This option will disable all mouse buttons. Specifically for people who use their keyboard to click.
+|
+
+|}
+
+==== Keyboard ====
+
+{|
+!width="5%"| 选项
+!width="5%"| 效果
+!width="5%"| 备注
+|-
+| Left Game Key
+| Tap to change
+| Click any key in keyboard to change the key. Default: <code>Z</code>. No effect in Android port
+|-
+| Right Game Key
+| Tap to change
+| Click any key in keyboard to change the key. Default: <code>X</code>. No effect in Android port
+|}
+
+=== Custom ===
+
+==== Difficulty ====
+
+{|
+!width="5%"| 选项
+!width="5%"| 效果
+!width="5%"| 备注
+|-
+| Fixed Circle Size (CS)
+| Force the size of circles and sliders
+| Disabled - 10.0
+|-
+| Fixed HP Drain Rate (HP)
+| Force rate of health loss
+| Disabled - 10.0
+|-
+| Fixed Approach Rate (AR)
+| Force display length of hit objects
+| Disabled - 10.0
+|-
+| Fixed Overall Difficulty (OD)
+| Force time window judgement
+| Disabled - 10.0
+|-
+| Fixed Speed
+| Determines the speed of the music
+| Disabled - 3.00x. Can be sped up again using Double Time mod.
+|}
+
+==== Seeking ====
+
+{|
+!width="5%"| 选项
+!width="5%"| 效果
+!width="5%"| 备注
+|-
+| Track Checkpoint
+| Press <code>Ctrl</code>+<code>L</code> while playing to load a checkpoint, and <code>Ctrl</code>+<code>S</code> to set one.
+| Slide to change the timing. PC only. Does not work on Android port.
+|-
+| Replay Seeking
+| Enable a seeking bar on the left side of the screen during replays.
+| 仅限桌面版
+|}
+
+==== Miscellaneous ====
+
+{|
+!width="5%"| 选项
+!width="5%"| 效果
+!width="5%"| 备注
+|-
+| Detailed loading progress
+| Display more specific loading information in the splash screen.
+|
+
+|}
+
+==== Extras ====
+
+{|
+!width="5%"| 选项
+!width="5%"| 效果
+!width="5%"| 备注
+|-
+| UI Scale
+| Scales aesthetics UI elements except Hit Objects and the playfield. Restart required.
+| 0.2 - 3.0. Default: 2.0
+|-
+| Enable in-game pause button
+| Shows an in-game pause button {located at lower-right of the screen}
+|
+
+|-
+| Enable New Slider
+| Use the new Slider style.
+|
+
+|-
+| Old Slider Quality
+| Lower value for better looking sliders
+| 1 - 7. Enable New Slider must be disabled.
+|-
+| Enable in-game scoreboard
+| Display the in-game scoreboard
+|
+
+|-
+| Remove some spinner UI elements
+| Makes spinners less laggy (maybe)
+|
+
+|}
+
+'''Note:-'''
+
+* Unless stated, the options apply immediately after modification.
+* '''Restart''' = <code>Ctrl</code> + <code>Shift</code> + <code>F5</code> (PC only).
+* For ''Android'', close and open opsu! after applying the change.
+
+__NOTOC__
