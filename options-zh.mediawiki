@@ -132,7 +132,7 @@
 ! Notes
 |-
 | Background dim
-| Percentage of dim the background image during gameplay
+| 调整背景图片有多暗，数值越大亮度越低。
 | 0% - 100%
 |-
 | Force default playfield
@@ -141,7 +141,7 @@
 
 |-
 | Show Hit Error Bar
-| Shows precisely how accurate you were with each hit
+| 显示你每次击打物体时的准确度
 |
 
 |}
@@ -156,23 +156,23 @@
 !width="5%"| 备注
 |-
 | Master
-| Global volume level.
+| 主音量
 | 0% - 100%
 |-
 | Music
-| Volume of music.
+| 音乐的音量
 | 0% - 100%
 |-
 | Effects
-| Volume of menu and game sounds
+| 游戏音效的音量
 | 0% - 100%
 |-
 | Hit sounds
-| Volume of hit sounds
+| 击打物体音效
 | 0% - 100%
 |-
 | Disable all sound effects
-| May resolve Linux sound driver issues. Requires a restart.
+| 关闭所有音效，可能可以解决linux下没有声音的问题，需要重启游戏
 |
 
 |}
@@ -185,7 +185,7 @@
 !width="5%"| 备注
 |-
 | Universal offset
-| Adjust this value if hit objects are out of sync.
+| 如果击打物体与音乐不同步，调整这个数值（Windows通常开-82比较好）
 | -500ms - 500ms (-75ms)
 |}
 
@@ -199,30 +199,30 @@
 !width="5%"| 备注
 |-
 | Skin
-| Click to change skin
-| Default skin is called “Default”
+| [[skin zh|更换皮肤]]
+| 默认皮肤叫做"Deafult"
 |-
 | Load HD images
-| Load HD (<code>@2x</code>) images when available. Increases memory usage and loading times.
+| 当可以时加载高清材质 (<code>@2x</code>) . 会让加载时间变长
 |
 
 |-
 | Ignore all beatmap skins
-| Ignore Beatmaps’ Skins
+| 无视地图的内置材质
 |
 
 |-
 | Always use skin cursor
-| Use own skin cursor
+| 使用皮肤的光标
 |
 
 |-
 | Cursor Size
-| Change the cursor scale
+| 调整光标的尺寸
 | 0.50x - 2.00x. Default is 1.00x
 |-
 | Disable Cursor
-| Hide the cursor sprite
+| 禁用光标的显示（触屏党建议打开）
 |
 
 |}
@@ -237,11 +237,11 @@
 !width="5%"| 备注
 |-
 | Disable mouse wheel in play mode
-| During play, you can use the mouse wheel to adjust the volume and pause the game. This will disable that functionality.
+| 进行游戏中你可以用鼠标中键调整音量或者暂停游戏，这个选项会禁用这个功能
 | No effect in Android port
 |-
 | Disable mouse buttons in play mode
-| This option will disable all mouse buttons. Specifically for people who use their keyboard to click.
+| 禁用所有鼠标按键功能，建议键盘党开启
 |
 
 |}
@@ -255,7 +255,7 @@
 |-
 | Left Game Key
 | Tap to change
-| Click any key in keyboard to change the key. Default: <code>Z</code>. No effect in Android port
+| 更换游戏中负责左键的键盘按键. 默认是 <code>Z</code>，安卓版无效
 |-
 | Right Game Key
 | Tap to change
