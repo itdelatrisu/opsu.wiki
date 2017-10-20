@@ -259,7 +259,7 @@
 |-
 | Right Game Key
 | Tap to change
-| Click any key in keyboard to change the key. Default: <code>X</code>. No effect in Android port
+| 更换游戏中负责右键的键盘按键. 默认是 <code>X</code>，安卓版无效
 |}
 
 === Custom ===
@@ -272,24 +272,24 @@
 !width="5%"| 备注
 |-
 | Fixed Circle Size (CS)
-| Force the size of circles and sliders
+| 强制设置物体大小
 | Disabled - 10.0
 |-
 | Fixed HP Drain Rate (HP)
-| Force rate of health loss
+| 强制设置掉血速度
 | Disabled - 10.0
 |-
 | Fixed Approach Rate (AR)
-| Force display length of hit objects
+| 强制设置缩圈速度
 | Disabled - 10.0
 |-
 | Fixed Overall Difficulty (OD)
-| Force time window judgement
+| 强制设置全局难度
 | Disabled - 10.0
 |-
 | Fixed Speed
-| Determines the speed of the music
-| Disabled - 3.00x. Can be sped up again using Double Time mod.
+| 强制设置音乐速度
+| Disabled - 3.00x. 可以用DT(其实和osu!的NC性质一样，会变调)继续加速
 |}
 
 ==== Seeking ====
@@ -300,8 +300,8 @@
 !width="5%"| 备注
 |-
 | Track Checkpoint
-| Press <code>Ctrl</code>+<code>L</code> while playing to load a checkpoint, and <code>Ctrl</code>+<code>S</code> to set one.
-| Slide to change the timing. PC only. Does not work on Android port.
+| 使用<code>Ctrl</code>+<code>L</code>来加载一个CUE点, 用<code>Ctrl</code>+<code>S</code>来设置一个CUE点
+| 滑动来调整CUE的位置，仅限桌面版
 |-
 | Replay Seeking
 | Enable a seeking bar on the left side of the screen during replays.
@@ -316,7 +316,7 @@
 !width="5%"| 备注
 |-
 | Detailed loading progress
-| Display more specific loading information in the splash screen.
+| 在启动屏幕显示更加详细的加载信息
 |
 
 |}
@@ -357,10 +357,10 @@
 
 |}
 
-'''Note:-'''
+'''请注意'''
 
-* Unless stated, the options apply immediately after modification.
-* '''Restart''' = <code>Ctrl</code> + <code>Shift</code> + <code>F5</code> (PC only).
-* For ''Android'', close and open opsu! after applying the change.
+* 除非另有说明，设置项修改后会立即被应用。
+* '''重启游戏t''' = <code>Ctrl</code> + <code>Shift</code> + <code>F5</code> (仅限桌面版).
+* ''安卓版''请在设置完成后杀进程重启游戏来应用设置
 
 __NOTOC__
