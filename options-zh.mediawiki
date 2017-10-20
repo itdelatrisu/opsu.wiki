@@ -99,7 +99,7 @@
 
 |}
 
-==== Main Menu ====
+==== Main Menu 主菜单 ====
 
 {|
 !width="5%"| 选项
@@ -122,9 +122,9 @@
 
 |}
 
-=== Gameplay ===
+=== Gameplay 游戏 ===
 
-==== General ====
+==== General 常规 ====
 
 {|
 ! Option
@@ -146,9 +146,9 @@
 
 |}
 
-=== Audio ===
+=== Audio 音频 ===
 
-==== Volume ====
+==== Volume 音量 ====
 
 {|
 !width="5%"| 选项
@@ -177,7 +177,7 @@
 
 |}
 
-==== Offset Adjustment ====
+==== Offset Adjustment 偏移量调整 ====
 
 {|
 !width="5%"| 选项
@@ -189,9 +189,9 @@
 | -500ms - 500ms (-75ms)
 |}
 
-=== Skin ===
+=== Skin 外观 ===
 
-==== Skin ====
+==== Skin 外观 ====
 
 {|
 !width="5%"| 选项
@@ -227,9 +227,9 @@
 
 |}
 
-=== Input ===
+=== Input 输入 ===
 
-==== Mouse ====
+==== Mouse 鼠标 ====
 
 {|
 !width="5%"| 选项
@@ -246,7 +246,7 @@
 
 |}
 
-==== Keyboard ====
+==== Keyboard 键盘 ====
 
 {|
 !width="5%"| 选项
@@ -262,9 +262,9 @@
 | 更换游戏中负责右键的键盘按键. 默认是 <code>X</code>，安卓版无效
 |}
 
-=== Custom ===
+=== Custom 自定义 ===
 
-==== Difficulty ====
+==== Difficulty 难度 ====
 
 {|
 !width="5%"| 选项
@@ -292,7 +292,7 @@
 | Disabled - 3.00x. 可以用DT(其实和osu!的NC性质一样，会变调)继续加速
 |}
 
-==== Seeking ====
+==== Seeking  ====
 
 {|
 !width="5%"| 选项
@@ -308,7 +308,7 @@
 | 仅限桌面版
 |}
 
-==== Miscellaneous ====
+==== Miscellaneous 杂项 ====
 
 {|
 !width="5%"| 选项
@@ -321,7 +321,7 @@
 
 |}
 
-==== Extras ====
+==== Extras 额外设定 ====
 
 {|
 !width="5%"| 选项
