@@ -329,30 +329,30 @@
 !width="5%"| 备注
 |-
 | UI Scale
-| Scales aesthetics UI elements except Hit Objects and the playfield. Restart required.
+| 调整除了Hit Objects和Playfield之外的界面元素尺寸，需要重启游戏
 | 0.2 - 3.0. Default: 2.0
 |-
 | Enable in-game pause button
-| Shows an in-game pause button {located at lower-right of the screen}
+| 游戏中显示暂停按钮
 |
 
 |-
 | Enable New Slider
-| Use the new Slider style.
+| 使用新版滑条（部分机型不可用）
 |
 
 |-
 | Old Slider Quality
-| Lower value for better looking sliders
-| 1 - 7. Enable New Slider must be disabled.
+| 旧版滑条质量
+| 1 - 7. 必须禁用新版滑条
 |-
 | Enable in-game scoreboard
-| Display the in-game scoreboard
+| 显示游戏内计分板
 |
 
 |-
 | Remove some spinner UI elements
-| Makes spinners less laggy (maybe)
+| 让转圈圈更少卡顿（或许吧...）
 |
 
 |}
