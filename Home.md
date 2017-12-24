@@ -35,7 +35,7 @@ opsu! runs on Windows, OS X, and Linux platforms. A [libGDX](https://github.com/
 ### What is the difference against osu! ?
 
 - Some slidertypes may not have support yet.
-- Free access to psuedo-osu!direct service (is an osu!supporter feature in _osu!_).
+- Free access to pseudo-osu!direct service (is an osu!supporter feature in _osu!_).
 - Dynamic Main Menu background based on the current song's background (can be disabled; is an osu!supporter feature in _osu!_).
 - May need to change the `Music Offset` value if hit objects are out of sync.
 - opsu! allows any beatmaps to forcefully use a predefined "Difficulty Settings" set in the `Options` sidebar.
