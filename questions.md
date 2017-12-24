@@ -1,3 +1,5 @@
+[opsu main]: https://itdelatrisu.github.io/opsu/ "opsu! main website"
+
 # Questions
 
 ## Is there a beatmap specially made for opsu! ?
@@ -10,7 +12,7 @@ There are no beatmaps created specifically for opsu!.
 
 Cut and paste all the beatmaps to `opsu/Songs` manually using the device's `File Explorer` or equivalent.
 
-Unconfirmed note: T-Aiko is unable to use `mnt/sdcard/opsu/Songs` directory for some reason (it gives unknown error \[T-Aiko\]).
+Unconfirmed note: T-Aiko is unable to use `mnt/sdcard/opsu/Songs` directory for some reason (it gives unknown error).
 
 ## Why is the default skin different?
 
