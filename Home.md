@@ -62,6 +62,7 @@ _opsu! Main Menu (first version)_
 - The theme song used:-
   - [Jingle Punks: On the Bach](https://www.youtube.com/audiolibrary/music "Jingle Punks: On the Bach on Youtube")
   - [Rainbows - Kevin MacLeod](http://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600063 "Rainbows by Kevin MacLeod (incompetech.com). License under CC v3.0. ISRC: USUAN1600063.") [Current]
+- [The credits file in opsu! repository](https://github.com/itdelatrisu/opsu/blob/master/CREDITS.md "CREDITS.md in opsu! repository")
 
 ## Links
 
