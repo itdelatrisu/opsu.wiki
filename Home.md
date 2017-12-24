@@ -8,11 +8,9 @@
 [opsu]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu-logo.png "opsu! logo"
 [MM1]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu_MM1.jpg "opsu! Main Menu (first version)"
 
-# opsu!
-
 ![opsu! logo][opsu]
 
-[**opsu!**][opsu forum] is an unofficial open-source port of _osu!_ created by [@itdelatrisu](https://github.com/itdelatrisu/ "itdelatrisu GitHub profile page"), a rhythm game based on popular commercial games such as Ouendan and Elite Beat Agents. It is written in _Java_ using _[Slick2D](http://slick.ninjacave.com/ "Slick2D")_ and _[LWJGL](http://lwjgl.org/ "LWJGL")_, wrappers around the _OpenGL_ and _OpenAL_ libraries.
+[**opsu!**][opsu forum] is an unofficial open-source port of _osu!_ created by [itdelatrisu](https://github.com/itdelatrisu/ "itdelatrisu GitHub profile page"), a rhythm game based on popular commercial games such as Ouendan and Elite Beat Agents. It is written in _Java_ using _[Slick2D](http://slick.ninjacave.com/ "Slick2D")_ and _[LWJGL](http://lwjgl.org/ "LWJGL")_, wrappers around the _OpenGL_ and _OpenAL_ libraries.
 
 opsu! runs on Windows, OS X, and Linux platforms. A [libGDX](https://github.com/fluddokt/opsu "opsu! fork from fluddokt") port by [@fluddokt](https://github.com/fluddokt/ "fluddokt GitHub profile page") additionally supports Android devices.
 
@@ -28,7 +26,7 @@ opsu! runs on Windows, OS X, and Linux platforms. A [libGDX](https://github.com/
 
 ## Adding beatmaps
 
-[[Please refer to the addBeatmap page for more information|addBeatmap]]
+[[Please refer to the Adding Beatmaps page for more information|adding-beatmaps]]
 
 ## Gameplay
 
