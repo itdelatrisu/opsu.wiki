@@ -32,23 +32,7 @@ opsu! runs on Windows, OS X, and Linux platforms. A [libGDX](https://github.com/
 
 ## Gameplay
 
-### What is the difference against osu! ?
-
-- Some slidertypes may not have support yet.
-- Free access to pseudo-osu!direct service (is an osu!supporter feature in _osu!_).
-- Dynamic Main Menu background based on the current song's background (can be disabled; is an osu!supporter feature in _osu!_).
-- May need to change the `Music Offset` value if hit objects are out of sync.
-- opsu! allows any beatmaps to forcefully use a predefined "Difficulty Settings" set in the `Options` sidebar.
-- opsu! has about the same amount of Game Modifiers (in-progress) to _osu!_.
-
-#### For Android players
-
-- More faithful to _osu!_.
-  - opsu! Desktop is almost the same as opsu! Android.
-- For a small screen (4-inch and below) or having difficulty reading the user interface, the user interface can be scaled in the options screen under Extras;UI Scale.
-  - In doubt, use the left side of the screen for scrolling.
-    - Absolute Scrolling (right-click to _speedscroll_ the scrollbar _exactly_ to the cursor location by top-down distance) is disabled here.
-- No support for video in Android port, yet.
+[[Please refer to the gameplay page for more information|gameplay]]
 
 ## Interface
 
@@ -64,29 +48,7 @@ opsu! runs on Windows, OS X, and Linux platforms. A [libGDX](https://github.com/
 
 ## Questions
 
-### Is there a beatmap specially made for opsu! ?
-
-Any beatmap that is made for original _osu!_ is also made for opsu!.
-
-There are no beatmaps created specifically for opsu!.
-
-### I have many beatmaps in T-Aiko...
-
-Cut and paste all the beatmaps to `opsu/Songs` manually using the device's `File Explorer` or equivalent.
-
-Unconfirmed note: T-Aiko is unable to use `mnt/sdcard/opsu/Songs` directory for some reason (it gives unknown error \[T-Aiko\]).
-
-### Why is the default skin different?
-
-[All osu! graphic and other game assets are copyright ppy Pty Ltd. \[...\] You are NOT permitted to use these graphics outside of skins and/or beatmaps. This includes using them on other websites, games, products etc.](http://osu.ppy.sh/forum/t/129191/ "osu! Default Skin Template (2014-04-11) UPDATE by peppy")
-
-### opsu! in Google Store?
-
-A direct rip of fluddokt version as per mentioned in [itdelatrisu issue #346](https://github.com/itdelatrisu/opsu/issues/346) and [fluddokt issue #232](https://github.com/fluddokt/opsu/issues/232). itdelatrisu stated to not care as long as it does not violate the GPL license and fluddokt has not given a response as time of writing (24/12/2017, Christmas Eve).
-
-The source of concern can be based on lack of same licensing (specifically, `GPL-3.0`), the commit history itself, the `README.md` not crediting fluddokt since it is based on fluddokt fork, and [the unprofessional response to user Turquoise2_ regarding the "Loading" error faced rather than an attempt to actually fix it](https://www.reddit.com/r/osugame/comments/7f2kay/opsu_now_on_google_play_store/).
-
-Consider downloading from [official website releases][opsu main] for now rather than Google Play version whenever possible.
+[[Please visit the questions page for more information|questions]]
 
 ## Trivia
 
