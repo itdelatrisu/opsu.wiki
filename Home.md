@@ -72,9 +72,9 @@ There are no beatmaps created specifically for opsu!.
 
 ### I have many beatmaps in T-Aiko...
 
-Cut and Paste all the beatmaps to `opsu/Songs` manually using the device's File Explorer.
+Cut and paste all the beatmaps to `opsu/Songs` manually using the device's `File Explorer` or equivalent.
 
-Unconfirmed Note: T-Aiko is unable to use `mnt/sdcard/opsu/Songs` directory for some reason (it gives unknown error \[T-Aiko\]).
+Unconfirmed note: T-Aiko is unable to use `mnt/sdcard/opsu/Songs` directory for some reason (it gives unknown error \[T-Aiko\]).
 
 ### Why is the default skin different?
 
