@@ -64,20 +64,21 @@ opsu! runs on Windows, OS X, and Linux platforms. A [libGDX](https://github.com/
 
 ## Questions
 
-### Is there a beatmap specially made for opsu!?
+### Is there a beatmap specially made for opsu! ?
 
 Any beatmap that is made for original _osu!_ is also made for opsu!.
 
-There were no beatmaps created specifically for opsu!.
+There are no beatmaps created specifically for opsu!.
 
-### I have many beatmaps in T-Aiko/osu!droid...
+### I have many beatmaps in T-Aiko...
 
-- Cut and Paste all the beatmaps to `opsu/Songs` manually using the device's File Explorer.
-  - (Unconfirmed) T-Aiko/osu!droid is/are unable to use `mnt/sdcard/opsu/Songs` directory for some reason (it will crash \[osu!droid\] or gives unknown error \[T-Aiko\]).
+Cut and Paste all the beatmaps to `opsu/Songs` manually using the device's File Explorer.
+
+Unconfirmed Note: T-Aiko is unable to use `mnt/sdcard/opsu/Songs` directory for some reason (it gives unknown error \[T-Aiko\]).
 
 ### Why is the default skin different?
 
-[All osu! graphic and other game assets are copyright ppy Pty Ltd. \[...\] You are NOT permitted to use these graphics outside of skins and/or beatmaps. This includes using them on other websites, games, products etc.](http://osu.ppy.sh/forum/t/129191/)
+[All osu! graphic and other game assets are copyright ppy Pty Ltd. \[...\] You are NOT permitted to use these graphics outside of skins and/or beatmaps. This includes using them on other websites, games, products etc.](http://osu.ppy.sh/forum/t/129191/ "osu! Default Skin Template (2014-04-11) UPDATE by peppy")
 
 ### opsu! in Google Store?
 
