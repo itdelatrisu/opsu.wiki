@@ -56,11 +56,11 @@ opsu! runs on Windows, OS X, and Linux platforms. A [libGDX](https://github.com/
 
 ## Options screen
 
-[[Please visit the options page for more information|options]] ([[ZH|options_zh]])
+[[Please visit the options page for more information|options]] ([[ZH|options zh]])
 
 ## How to install skins
 
-[[Please visit the skin page for more information|skin]] ([[ZH|skin_zh]])
+[[Please visit the skin page for more information|skin]] ([[ZH|skin zh]])
 
 ## Questions
 
