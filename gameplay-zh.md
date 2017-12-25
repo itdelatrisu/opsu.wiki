@@ -8,6 +8,7 @@
 - 如果游戏与音乐不同步，需要修改offset
 - 可以在设置中为地图设置强制的难度系数(osu!才不会让你这么干呢，否则估计bancho会大乱)
 - opsu!有着与osu!差不多的mods.
+- double time模式等于osu!中的nightcore，half time模式等于osu!lazer中的daycore。
 
 ### For Android players
 
