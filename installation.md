@@ -11,7 +11,7 @@
 
 There are [`opsu`](https://aur.archlinux.org/packages/opsu "opsu! package in AUR") and [`opsu-git`](https://aur.archlinux.org/packages/opsu-git "opsu!-git package in AUR") available in the AUR ([Arch User Repository](https://wiki.archlinux.org/index.php/Arch_User_Repository "Arch User Repository (AUR) page in archlinux wiki")).
 
-This build uses [XDG](https://specifications.freedesktop.org/basedir-spec/basedir-spec-0.6.html "XDG v0.6 manual") so the config and the log files are in `$XDG_CONFIG_HOME/opsu`. The other user directories and files can be found in `$XDG_DATA_HOME/opsu`.
+This build uses [XDG](https://standards.freedesktop.org/basedir-spec/basedir-spec-latest.html "XDG latest manual") so the config and the log files are in `$XDG_CONFIG_HOME/opsu`. The other user directories and files can be found in `$XDG_DATA_HOME/opsu`.
 
 #### General
 
