@@ -32,7 +32,7 @@ See [Building](https://github.com/itdelatrisu/opsu#building "Building section in
 - Operate `opsu!-{version}.jar` _anywhere_.
   - Unless _osu!_ files were put somewhere else other than the default directory, then:
      - Set the paths manually in the configuration file (`.opsu.cfg`, generated when the program starts), or
-     - Run opsu! from the working directory (if _osu!_ in `G:\(directory name)`, then put `opsu!.jar` into _osu!_ folder located in `G:\`).
+     - Run opsu! from the working directory (if _osu!_ in `G:\(directory name)`, then put `opsu!.jar` into _osu!_ folder located in `G:\`)(Please notice that opsu! will NOT work if the path contains "!").
 - opsu! will operate in the Desktop as a Java program.
 
 ## Android's port
