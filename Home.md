@@ -54,9 +54,14 @@ opsu! runs on Windows, OS X, and Linux platforms. A [libGDX](https://github.com/
 ## Trivia
 
 ![opsu! Main Menu (first version)][MM1]
-![opsu! 0.16 Main Menu - Please notice that the default theme music is NOT _Circles_ by Nekodex!][MMNew]
 
 _opsu! Main Menu (first version)_
+
+![opsu! 0.16 Main Menu - Please notice that the default theme music is NOT _Circles_ by Nekodex!][MMNew]
+
+_opsu! 0.16 Main Menu - Please notice that the default theme music is NOT _Circles_ by Nekodex!_
+
+
 
 - Main menu image:-
   - [イア by 春アキ＠ついったー](http://www.pixiv.net/member_illust.php?mode=medium&illust_id=27065892 "IA by haru_aki pixiv source")
