@@ -12,9 +12,9 @@
 
 ### For Android players
 
-- More faithful to _osu!_.
-  - opsu! Desktop is almost the same as opsu! Android.
-- For a small screen (4-inch and below) or having difficulty reading the user interface, the user interface can be scaled in the options screen under Extras;UI Scale.
-  - In doubt, use the left side of the screen for scrolling.
-    - Absolute Scrolling (right-click to _speedscroll_ the scrollbar _exactly_ to the cursor location by top-down distance) is disabled here.
-- No support for video in Android port, yet.
+- 比 _osu!droid_ 更像 _osu!_.
+  - opsu!安卓版和opsu!桌面版几乎是一模一样的.
+- 如果你的屏幕太小或者觉得界面阅读很困难, 你可以在Extras;UI Scale里面调整界面大小，直到你满意.
+  - 使用屏幕左侧来滚动界面.
+    - 绝对滚动被禁用.
+- 安卓版暂时不支持视频播放(我的waifu们啊...)
