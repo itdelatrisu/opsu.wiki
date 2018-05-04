@@ -5,8 +5,9 @@
 [opsu android]: https://github.com/fluddokt/opsu/releases "opsu! Releases for .apk (fluddokt)"
 
 <!-- image -->
-[opsu]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu-logo.png "opsu! logo"
-[MM1]: https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu_MM1.jpg "opsu! Main Menu (first version)"
+[opsu]: http://web.archive.org/web/20171117160429/https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu-logo.png "opsu! logo"
+[MM1]: http://web.archive.org/web/20171117160428/https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/Opsu_MM1.jpg "opsu! Main Menu (first version)"
+Main Menu (first version)"
 
 ![opsu! logo][opsu]
 
