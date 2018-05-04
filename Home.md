@@ -11,6 +11,8 @@ Main Menu (first version)"
 
 ![opsu! logo][opsu]
 
+欢迎您！您知道opsu!wiki有中文版吗？[点击可前往](https://github.com/itdelatrisu/opsu/wiki/home%20zh)。
+
 [**opsu!**][opsu forum] is an unofficial open-source port of _osu!_ created by [itdelatrisu](https://github.com/itdelatrisu/ "itdelatrisu GitHub profile page"), a rhythm game based on popular commercial games such as Ouendan and Elite Beat Agents. It is written in _Java_ using _[Slick2D](http://slick.ninjacave.com/ "Slick2D")_ and _[LWJGL](http://lwjgl.org/ "LWJGL")_, wrappers around the _OpenGL_ and _OpenAL_ libraries.
 
 opsu! runs on Windows, OS X, and Linux platforms. A [libGDX](https://github.com/fluddokt/opsu "opsu! fork from fluddokt") port by [@fluddokt](https://github.com/fluddokt/ "fluddokt GitHub profile page") additionally supports Android devices.
