@@ -10,7 +10,7 @@
 - opsu!有着与osu!差不多的mods.
 - double time模式等于osu!中的nightcore，half time模式等于osu!lazer中的daycore。
 
-### For Android players
+### 安卓版
 
 - 比 _osu!droid_ 更像 _osu!_.
   - opsu!安卓版和opsu!桌面版几乎是一模一样的.
