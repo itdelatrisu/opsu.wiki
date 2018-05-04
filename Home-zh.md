@@ -10,6 +10,8 @@
 
 ![opsu! logo][opsu]
 
+accidentally come here? (Click me to go back to the English version of opsu!wiki)[https://github.com/itdelatrisu/opsu/wiki/Home] 
+
 [**opsu!**][opsu forum] 是一个由 [itdelatrisu](https://github.com/itdelatrisu/ "itdelatrisu GitHub profile page") dalao制作的osu!开源JAVA移植, 这是一个借鉴了osu!战斗应援团和Elite Beat Agents玩法的节奏游戏. 它使用JAVA开发，利用了[Slick2D](http://slick.ninjacave.com/ "Slick2D")_ 和 _[LWJGL](http://lwjgl.org/ "LWJGL")_。
 
 opsu!可以在大多数能运行JAVA SE的设备上运行（这意味着你可以在你的Windows，Mac，Linux，甚至你的安卓手机上玩你最喜欢的osu!游戏）。 除此之外，安卓版由 [@fluddokt](https://github.com/fluddokt/ "fluddokt GitHub profile page") dalao移植，利用了 [libGDX](https://github.com/fluddokt/opsu "opsu! fork from fluddokt") 来支持安卓设备。
