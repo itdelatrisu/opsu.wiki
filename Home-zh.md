@@ -10,56 +10,55 @@
 
 ![opsu! logo][opsu]
 
-[**opsu!**][opsu forum] 是一个由 [itdelatrisu](https://github.com/itdelatrisu/ "itdelatrisu GitHub profile page") dalao制作的osu!开源JAVA移植, a rhythm game based on popular commercial games such as Ouendan and Elite Beat Agents. It is written in _Java_ using _[Slick2D](http://slick.ninjacave.com/ "Slick2D")_ and _[LWJGL](http://lwjgl.org/ "LWJGL")_, wrappers around the _OpenGL_ and _OpenAL_ libraries.
+[**opsu!**][opsu forum] 是一个由 [itdelatrisu](https://github.com/itdelatrisu/ "itdelatrisu GitHub profile page") dalao制作的osu!开源JAVA移植, 这是一个借鉴了osu!战斗应援团和Elite Beat Agents玩法的节奏游戏. 它使用JAVA开发，利用了[Slick2D](http://slick.ninjacave.com/ "Slick2D")_ 和 _[LWJGL](http://lwjgl.org/ "LWJGL")_。
 
-opsu! runs on Windows, OS X, and Linux platforms. A [libGDX](https://github.com/fluddokt/opsu "opsu! fork from fluddokt") port by [@fluddokt](https://github.com/fluddokt/ "fluddokt GitHub profile page") additionally supports Android devices.
+opsu!可以在大多数能运行JAVA SE的设备上运行（这意味着你可以在你的Windows，Mac，Linux，甚至你的安卓手机上玩你最喜欢的osu!游戏）。 除此之外，安卓版由 [@fluddokt](https://github.com/fluddokt/ "fluddokt GitHub profile page") dalao移植，利用了 [libGDX](https://github.com/fluddokt/opsu "opsu! fork from fluddokt") 来支持安卓设备。
 
-## Releases
+## 更新
 
-***[Please refer to the official website release notes (itdelatrisu).][opsu desktop]***
+***[请参考opsu!的官方情报 (itdelatrisu).][opsu desktop]***
 
-***[Alternatively, Android's port official website release notes (fluddokt).][opsu android]***
+***[除此之外，这是opsu!安卓版的情报 (fluddokt).][opsu android]***
 
-## Installation
+## 安装
+[[请前往安装说明页面来获取更多信息|installation]]
 
-[[Please refer to the installation page for more information|installation]]
+## 添加地图
 
-## Adding beatmaps
+[[请前往地图添加页面来获取更多信息|adding-beatmaps]]
 
-[[Please refer to the Adding Beatmaps page for more information|adding-beatmaps]]
+## 游玩
 
-## Gameplay
+[[请前往游玩页面来获取更多信息|gameplay]]
 
-[[Please refer to the gameplay page for more information|gameplay]]
+## 界面
 
-## Interface
+[[请前往界面页面来获取更多信息|interface]]
 
-[[Please visit the interface page for more information|interface]]
+## 设置
 
-## Options screen
+[[请前往设置页面来获取更多信息|options]] ([[ZH|options zh]])
 
-[[Please visit the options page for more information|options]] ([[ZH|options zh]])
+## 如何安装皮肤
 
-## How to install skins
+[[请前往皮肤页面来获取更多信息|skin]] ([[ZH|skin zh]])
 
-[[Please visit the skin page for more information|skin]] ([[ZH|skin zh]])
+## 常见问题
 
-## Questions
+[[请前往常见问题页面来获取更多信息|questions]]
 
-[[Please visit the questions page for more information|questions]]
-
-## Trivia
+## 杂七杂八
 
 ![opsu! Main Menu (first version)][MM1]
 
 _opsu! Main Menu (first version)_
 
-- Main menu image:-
+- 主菜单图片:-
   - [イア by 春アキ＠ついったー](http://www.pixiv.net/member_illust.php?mode=medium&illust_id=27065892 "IA by haru_aki pixiv source")
   - [Teddy Kelley's photo](https://unsplash.com/photos/weuWmzv7xnU "Untitled photo by Teddy Kelley in unsplash.com") [Current]
-- The theme song used:-
+- 主题曲:-
   - [Jingle Punks: On the Bach](https://www.youtube.com/audiolibrary/music "Jingle Punks: On the Bach on Youtube")
-  - [Rainbows - Kevin MacLeod](http://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600063 "Rainbows by Kevin MacLeod (incompetech.com). License under CC v3.0. ISRC: USUAN1600063.") [Current]
+  - [Rainbows - Kevin MacLeod](http://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600063 "Rainbows by Kevin MacLeod (incompetech.com). 基于 CC v3.0. ISRC: USUAN1600063授权") [Current]
 - [The credits file in opsu! repository](https://github.com/itdelatrisu/opsu/blob/master/CREDITS.md "CREDITS.md in opsu! repository")
 
 ## Links
