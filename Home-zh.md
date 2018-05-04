@@ -21,31 +21,31 @@ opsu!可以在大多数能运行JAVA SE的设备上运行（这意味着你可�
 ***[除此之外，这是opsu!安卓版的情报 (fluddokt).][opsu android]***
 
 ## 安装
-[[请前往安装说明页面来获取更多信息|installation]]
+[[请前往安装说明页面来获取更多信息|installation-zh]]
 
 ## 添加地图
 
-[[请前往地图添加页面来获取更多信息|adding-beatmaps]]
+[[请前往地图添加页面来获取更多信息（英文）|adding-beatmaps]]
 
 ## 游玩
 
-[[请前往游玩页面来获取更多信息|gameplay]]
+[[请前往游玩页面来获取更多信息|gameplay-zh]]
 
 ## 界面
 
-[[请前往界面页面来获取更多信息|interface]]
+[[请前往界面页面来获取更多信息（英文）|interface]]
 
 ## 设置
 
-[[请前往设置页面来获取更多信息|options]] ([[ZH|options zh]])
+[[请前往设置页面来获取更多信息|options-zh]]
 
 ## 如何安装皮肤
 
-[[请前往皮肤页面来获取更多信息|skin]] ([[ZH|skin zh]])
+[[请前往皮肤页面来获取更多信息|skin-zh]]
 
 ## 常见问题
 
-[[请前往常见问题页面来获取更多信息|questions]]
+[[请前往常见问题页面来获取更多信息|questions-zh]]
 
 ## 杂七杂八
 
@@ -61,7 +61,7 @@ _opsu! Main Menu (first version)_
   - [Rainbows - Kevin MacLeod](http://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600063 "Rainbows by Kevin MacLeod (incompetech.com). 基于 CC v3.0. ISRC: USUAN1600063授权") [Current]
 - [The credits file in opsu! repository](https://github.com/itdelatrisu/opsu/blob/master/CREDITS.md "CREDITS.md in opsu! repository")
 
-## Links
+## 额外链接
 
 - [opsu! - an open-source osu! client (UNOFFICIAL)][opsu forum]
 - [opsu! official website][opsu main]
