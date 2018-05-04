@@ -11,7 +11,7 @@
 
 ![opsu! logo][opsu]
 
-accidentally come here? Click me to go back to the [opsu! English wiki]
+Accidentally come here? Click me to go back to the [opsu! English wiki]
 
 [**opsu!**][opsu forum] 是一个由 [itdelatrisu](https://github.com/itdelatrisu/ "itdelatrisu GitHub profile page") dalao制作的osu!开源JAVA移植, 这是一个借鉴了osu!战斗应援团和Elite Beat Agents玩法的节奏游戏. 它使用JAVA开发，利用了[Slick2D](http://slick.ninjacave.com/ "Slick2D")_ 和 _[LWJGL](http://lwjgl.org/ "LWJGL")_。
 
