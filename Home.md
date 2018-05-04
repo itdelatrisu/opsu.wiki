@@ -7,7 +7,7 @@
 <!-- image -->
 [opsu]: http://web.archive.org/web/20171117160429/https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/opsu-logo.png "opsu! logo"
 [MM1]: http://web.archive.org/web/20171117160428/https://osu.ppy.sh/help/wiki/Game_Modes/External_Ports/opsu!/img/Opsu_MM1.jpg "opsu! Main Menu (first version)"
-[MMNew]: https://www.yzwiki.com/p/uploads/big/97eed6ab710f45a2c725539f84b9cc43.jpg "Please notice that the default theme music is NOT _Circles_ by Nekodex!"
+[MMNew]: https://raw.githubusercontent.com/LovelyA72/misc-images/master/MMNew.jpg "opsu! 0.16 Main Menu - Please notice that the default theme music is NOT _Circles_ by Nekodex!"
 
 ![opsu! logo][opsu]
 
@@ -54,7 +54,7 @@ opsu! runs on Windows, OS X, and Linux platforms. A [libGDX](https://github.com/
 ## Trivia
 
 ![opsu! Main Menu (first version)][MM1]
-![opsu! 0.16 Main Menu(Please notice that the default theme music is NOT _Circles_ by Nekodex!)][MMNew]
+![opsu! 0.16 Main Menu - Please notice that the default theme music is NOT _Circles_ by Nekodex!][MMNew]
 
 _opsu! Main Menu (first version)_
 
