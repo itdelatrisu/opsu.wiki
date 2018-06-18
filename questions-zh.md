@@ -25,3 +25,10 @@
 为什么我们担心呢？因为我们担心许可证问题(明确`GPL-3.0`), commit本身, 因为来自fluddokt的fork， `README.md` 并没有提及 fluddokt， 以及 [对于Turquoise2_提出的加载错误选择给予一个不专业的回答而不是去修复它](https://www.reddit.com/r/osugame/comments/7f2kay/opsu_now_on_google_play_store/)。
 
 所以说，比起从Play商店下载，请考虑从官网下载（比心心~）！
+
+## 我要如何调节音量？
+
+下面三种方法都可以用来调节游戏音量:
+* 使用[options menu](https://github.com/itdelatrisu/opsu/wiki/options#volume)中的音量滑条,
+* 在主菜单滚动鼠标滚轮, 或者
+* 在歌曲选择界面按住alt并滚动滚轮
