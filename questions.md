@@ -25,3 +25,10 @@ A direct rip of fluddokt version as per mentioned in [itdelatrisu issue #346](ht
 The source of concern can be based on lack of same licensing (specifically, `GPL-3.0`), the commit history itself, the `README.md` not crediting fluddokt since it is based on fluddokt fork, and [the unprofessional response to user Turquoise2_ regarding the "Loading" error faced rather than an attempt to actually fix it](https://www.reddit.com/r/osugame/comments/7f2kay/opsu_now_on_google_play_store/).
 
 Consider downloading from [official website releases][opsu main] for now rather than Google Play version whenever possible.
+
+## How can I adjust the volume?
+
+You can adjust the volume in one of three ways:
+* use the volume slider in the [options menu](https://github.com/itdelatrisu/opsu/wiki/options#volume),
+* use the scroll wheel in the main screen, or
+* use the scroll wheel while holding the `Alt` key in the song selection screen.
