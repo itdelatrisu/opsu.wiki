@@ -1,4 +1,5 @@
 Located in Song Selection screen under `Other Options` (look below of the screen with four row of buttons, a profile card, opsu! play logo, and a back button; the rightmost button is `Other Options`).
+The menu can also be opened by pressing <kbd>CTRL+O</kbd> on the Main Menu or Song Selection screen.
 
 Slide left/right on the tab to decrease/increase the value respectively.
 
