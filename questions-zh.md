@@ -29,6 +29,6 @@
 ## 我要如何调节音量？
 
 下面三种方法都可以用来调节游戏音量:
-* 使用[options menu](https://github.com/itdelatrisu/opsu/wiki/options#volume)中的音量滑条,
+* 使用[options menu](https://github.com/itdelatrisu/opsu/wiki/options-zh#volume-%E9%9F%B3%E9%87%8F)中的音量滑条,
 * 在主菜单滚动鼠标滚轮, 或者
 * 在歌曲选择界面按住alt并滚动滚轮
