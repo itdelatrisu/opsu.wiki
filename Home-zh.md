@@ -70,5 +70,5 @@ _opsu! Main Menu (first version)_
 - [opsu! official website][opsu main]
   - [opsu! Desktop Releases for .jar (itdelatrisu)][opsu desktop]
   - [opsu! Releases for .apk (fluddokt)][opsu android]
-- [Opsu!Beatmap player for Android(Google Play version)](https://play.google.com/store/apps/details?id=fluddokt.opsu.android)
+- [Opsu!Beatmap player for Android(Google Play version)](https://play.google.com/store/apps/details?id=fluddokt.opsu.android) By [AnirudhRahul](https://github.com/AnirudhRahul)
 - [Bloodcat](http://bloodcat.com/osu/) (one of the download source)
