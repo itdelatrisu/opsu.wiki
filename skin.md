@@ -15,7 +15,7 @@ Move the skin folder into `(drive opsu! installed in)/opsu/Skin/`.
 ### Customize the avatar
 Avatar is a little image that shows with your username. opsu! supports avatar changing by the skin.
 
-* Resize your own avatar into a 1:1 aspect ratio(e.g. 100x100 or 256x256) and convert it into a png file if you not yet to do so.
+* Resize your own avatar into an 1:1 aspect ratio(e.g. 100x100 or 256x256) and convert it into a png file if you not yet to do so.
 * Rename the png file to `userX.png` , X should be an integer from 0 to 14.
 * Place the png file into your currently using skin.
 * You can now play with your own avatar!
