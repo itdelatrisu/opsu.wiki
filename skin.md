@@ -11,3 +11,11 @@ Move the skin folder into `(drive opsu! installed in)/opsu/Skin/`.
 
 - Any .zip or folder contents in the skin (to save space).
 - osu!taiko, osu!catch, and osu!mania skinning elements (if exist).
+
+### Customize the avatar
+Avatar is a little image that shows with your username. Opsu! supports avatar changing by the skin.
+
+* Resize your own avatar into a 1:1 aspect ratio(e.g. 100*100 or 256*256) and convert it into a png file if you not yet to do so.
+* Rename the png file to `userX.png` , X should be an integer from 0 to 14.
+* Place the png file into your currently using skin.
+* You can now play with your own avatar!
