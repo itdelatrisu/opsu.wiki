@@ -1,4 +1,4 @@
-opsu需要beatmaps来工作，这些文件包含了游戏数据。 你可以从opsu!direct下载或者手动从[下载服务器](#download-servers)获取beatmaps。
+opsu!需要beatmaps来工作，这些文件包含了游戏数据。 你可以从opsu!direct下载或者手动从[下载服务器](#download-servers)获取beatmaps。
 
 ## 桌面版
 
