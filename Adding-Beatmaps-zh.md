@@ -52,5 +52,5 @@ opsu!direct支持下列服务器:
 - [Ripple](https://ripple.moe/)
 
 你也可以尝试这些服务器:
-- [osu! website](https://osu.ppy.sh) -- requires an account
-- [YaS Online](https://osu.yas-online.net/) -- serves 'Beatmap Packs'
+- [osu! website](https://osu.ppy.sh/home) -- ppy的服务器，需要osu!账号，但是为什么不注册一个呢？
+- [YaS Online](https://osu.yas-online.net/) -- 你可以从这里下载到'图包'
