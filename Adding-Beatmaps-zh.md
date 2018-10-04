@@ -41,7 +41,7 @@ opsu! 会找到一个已有的osu!游戏来读取beatmaps
 - 不同的文件要放在不同的文件夹中
   - 如果文件是 **`.osz` or `.zip` files**, 应该放进 `opsu/Import` 中.
   - 而如果文件是 **已经解包的歌曲 (例如说在osu!的Songs文件夹中)**, 应该放进 `opsu/Songs` 中.
-- Disconnect device and launch opsu!
+- 断开设备的连接并启动游戏。
 
 ## 下载服务器
 
