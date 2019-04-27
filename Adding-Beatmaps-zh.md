@@ -31,7 +31,7 @@ opsu! 会找到一个已有的osu!游戏来读取beatmaps
 
 - 打开浏览器，前往 [Bloodcat](http://bloodcat.com/osu/?s=1).
 - 选择歌曲来下载
-- 歌曲要下载到 `(opsu! install location)/opsu/Import`。
+- 歌曲要下载到 `0/opsu/Import`。
 - 等待下载完成。
 - 现在你就可以玩你下载的歌曲了！
 
