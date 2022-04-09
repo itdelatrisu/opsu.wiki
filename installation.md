@@ -39,9 +39,9 @@ See [Building](https://github.com/itdelatrisu/opsu#building "Building section in
 
 **How to install (PC way)**
 
-- Visit [opsu! homepage](https://bit.ly/3uAAoOD).
+- Visit [opsu! homepage][homepage].
 - Tap on the `Android release` button.
-  - Alternatively, for older version, go to [opsu! releases](https://bit.ly/3uAAoOD) and pick a version.
+  - Alternatively, for older version, go to [opsu! releases][releases] and pick a version.
 - Wait for download to complete
 - Transfer the `.apk` file to the device using the suitable USB cable (Bluetooth is possible but using USB is much more efficient).
   - Please set the device to `USB connection mode` first depending on device requirement.
@@ -52,7 +52,7 @@ See [Building](https://github.com/itdelatrisu/opsu#building "Building section in
 
 **How to install (Device way)**
 
-- Visit [opsu! homepage](https://bit.ly/3uAAoOD).
+- Visit [opsu! homepage][homepage].
 - Tap on the `Android release` button and download it.
 - Wait for download to complete and allow `opsu!-android{releasenum}.apk` to install.
   - If the phone alerts about the security issue, disable the `Unknown source` button. It can re-enabled later anyway in Settings.
