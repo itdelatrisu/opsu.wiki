@@ -20,7 +20,7 @@
 
 ## 我在Play商店看到了opsu!
 
-正如同这几个帖子所说的（[itdelatrisu issue #346](https://github.com/itdelatrisu/opsu/issues/346) 和 [fluddokt issue #232](https://github.com/fluddokt/opsu/issues/232)），这是一个opsu!的rip版本。 itdelatrisu并不对此表示关心除非它违反了GPL协议(高举GPL旗帜~ 前进！前进！前进！) 并且 fluddokt 还没有提供一个准确的回复 (24/12/2017, Christmas Eve).
+正如同这几个帖子所说的（[itdelatrisu issue #346](https://github.com/itdelatrisu/opsu/issues/346) 和 [fluddokt issue #232](https://github.com/fluddokt/opsu/issues/232)），这是一个opsu!的rip版本。 itdelatrisu并不对此表示关心除非它违反了GPL协议, 并且 fluddokt 还没有提供一个准确的回复 (24/12/2017, Christmas Eve).
 
 为什么我们担心呢？因为我们担心许可证问题(明确`GPL-3.0`), commit本身, 因为来自fluddokt的fork， `README.md` 并没有提及 fluddokt， 以及 [对于Turquoise2_提出的加载错误选择给予一个不专业的回答而不是去修复它](https://www.reddit.com/r/osugame/comments/7f2kay/opsu_now_on_google_play_store/)。
 
